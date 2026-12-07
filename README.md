@@ -1,0 +1,1 @@
+# YOLO Aerial Environmental Detection of Egg Sites (AEDES)
